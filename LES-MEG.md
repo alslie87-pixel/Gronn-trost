@@ -80,8 +80,8 @@ klassene `.gt-kontakt…` i `<style>` øverst i index.html:
   står øverst i `<head>` i index.html og vilkaar.html. Hovedadressen er https://gronntrost.no/
   (uten www).
 - Strukturerte data for Google og AI-søk ligger i `<script type="application/ld+json">` i
-  `<head>` på index.html: bedriften (LocalBusiness med telefon, e-post, org.nr og de 12
-  kommunene), de fire pakkene med pris (Service) og spørsmålene (FAQPage).
+  `<head>` på index.html: bedriften (LocalBusiness med telefon, e-post, org.nr og de fire
+  kommunene Moss, Vestby, Råde og Våler), de fire pakkene med pris (Service) og spørsmålene (FAQPage).
 - «Spørsmål og svar» (#faq, mellom Om oss og Kontakt) står som vanlig tekst i malen, ikke i en
   liste i scriptet, så søkemotorer og AI-søk som ikke kjører JavaScript også ser den. Teksten må
   være helt lik i seksjonen og i FAQPage – endrer du ett svar, endre det begge steder.
